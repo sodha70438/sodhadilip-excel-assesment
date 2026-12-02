@@ -1,0 +1,11 @@
+OrderID,Cuisine,DeliveryTime,Revenue
+O1,North Indian,35,450
+O2,Chinese,62,
+O3,Italian,28,720
+O4,Fast Food,-5,300
+O5,Chinese,45,
+O6,North Indian,70,510
+O7,Italian,33,
+O8,Fast Food,25,260
+,,,
+O9,Chinese,40,380
